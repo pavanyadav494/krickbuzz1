@@ -38,4 +38,6 @@ Configure these environment variables in Vercel (Production and Preview as neede
 - `VITE_SUPABASE_URL`
 - `VITE_SUPABASE_PUBLISHABLE_KEY`
 
+After adding or changing environment variables, redeploy the production branch so the build picks them up.
+
 Do not commit `.env` files. Note: local demo accounts and fan data are stored under `.data/`, which is ignored by Git and is not durable on serverless hosting. Configure a persistent production auth/data store before relying on accounts or fan data in a public deployment.
